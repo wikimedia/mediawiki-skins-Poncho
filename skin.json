@@ -8,7 +8,7 @@
 	"type": "skin",
 	"license-name": "GPL-3.0-only",
 	"requires": {
-		"MediaWiki": ">= 1.40.0"
+		"MediaWiki": ">= 1.46"
 	},
 	"MessagesDirs": {
 		"Poncho": [
@@ -24,6 +24,15 @@
 					"bodyOnly": true,
 					"responsive": true,
 					"template": "Poncho",
+					"menus": [
+						"views",
+						"actions",
+						"variants",
+						"user-menu",
+						"notifications",
+						"user-interface-preferences",
+						"user-page"
+					],
 					"styles": [
 						"oojs-ui-core.styles",
 						"oojs-ui.styles.icons-user",

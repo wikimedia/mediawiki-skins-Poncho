@@ -211,10 +211,28 @@ class Poncho extends BaseTemplate {
 	}
 
 	/**
+	 * Backwards compatibility method to get personal tools the "classic" way, merging
+	 * the user-interface-preferences, user-page, notifications and user-menu menus (T422975).
+	 *
+	 * @return array
+	 */
+	private function getPersonalToolsClassic() {
+		$cNav = $this->get( 'content_navigation' );
+		$personalTools = array_merge(
+			$cNav['user-interface-preferences'],
+			$cNav['user-page'],
+			$cNav['notifications'],
+			$cNav['user-menu']
+		);
+
+		return $this->getSkin()->getPersonalToolsForMakeListItem( $personalTools );
+	}
+
+	/**
 	 * Return the user menu of the header
 	 */
 	function getUserMenu() {
-		$userMenu = array_slice( $this->getPersonalTools(), 0, -1 );
+		$userMenu = array_slice( $this->getPersonalToolsClassic(), 0, -1 );
 
 		$skin = $this->getSkin();
 		$user = $skin->getUser();
@@ -236,7 +254,7 @@ class Poncho extends BaseTemplate {
 			'class' => 'text',
 		];
 
-		$userMenu += array_slice( $this->getPersonalTools(), -1 );
+		$userMenu += array_slice( $this->getPersonalToolsClassic(), -1 );
 
 		// Unset irrelevant and repeated options
 		unset( $userMenu['anonuserpage'] );
