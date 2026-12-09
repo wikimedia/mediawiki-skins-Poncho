@@ -4,12 +4,13 @@
 			"Ajeje Brazorf",
 			"Raymond",
 			"Robby",
-			"Sophivorus"
+			"Sophivorus",
+			"Srf123"
 		]
 	},
 	"poncho-desc": "{{desc|name=Poncho|url=https://www.mediawiki.org/wiki/Skin:Poncho|what=skin}}",
 	"poncho-menu": "Alternative text for the main menu icon.",
-	"poncho-languages": "Alternative text for the languages menu icon.",
+	"poncho-languages": "Alternative text for the languages menu icon.\n{{Identical|Language}}",
 	"poncho-notifications": "Alternative text for the notifications menu icon.",
 	"poncho-user": "Alternative text for the user menu icon.",
 	"poncho-more": "Label for the button to show more page options.",
