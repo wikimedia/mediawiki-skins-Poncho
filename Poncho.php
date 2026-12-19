@@ -1,11 +1,13 @@
 <?php
 
+use MediaWiki\Context\RequestContext;
 use MediaWiki\Extension\Notifications\Mapper\NotificationMapper;
 use MediaWiki\Extension\Notifications\DataOutputFormatter;
 use MediaWiki\Html\Html;
 use MediaWiki\Linker\Linker;
 use MediaWiki\MediaWikiServices;
 use MediaWiki\Registration\ExtensionRegistry;
+use MediaWiki\Output\OutputPage;
 use MediaWiki\Title\Title;
 
 // @todo Migrate to SkinMustache
