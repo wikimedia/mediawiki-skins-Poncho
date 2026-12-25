@@ -1,12 +1,21 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
+	"poncho-desc": "سادہ، صاف، جوابدہ تے موبائل کیتے موزوں سکن۔",
 	"poncho-menu": "مینیو",
 	"poncho-languages": "زباناں",
 	"poncho-notifications": "اطلاع نامے",
 	"poncho-user": "ورتݨ آلا",
-	"poncho-more": "ٻئے"
+	"poncho-more": "ٻئے",
+	"poncho-enable-dark-mode": "اندھارا انداز فعال کرو",
+	"poncho-disable-dark-mode": "اندھارا انداز غیر فعال کرو",
+	"poncho-enable-read-mode": "پڑھݨ دا انداز فعال کرو",
+	"poncho-disable-read-mode": "پڑھݨ دا انداز غیر فعال کرو",
+	"poncho-no-languages": "ایں صفحے کیتے کوئی انٹرویکی لنک کائنی۔",
+	"poncho-no-notifications": "تہاݙے کول کوئی نویں اطلاع کائنی۔",
+	"poncho-new-message": "تہاکوں ݙوجھے ورتݨ آلے توں نواں پیغام ملا ہے۔"
 }
